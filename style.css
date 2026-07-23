@@ -1,0 +1,128 @@
+body {
+    background-color: #1e1e24;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+#game-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform-origin: center;
+}
+
+#score-board {
+    display: flex;
+    gap: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+#high-score-board {
+    color: #FFD700;
+}
+
+#canvas-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    position: relative;
+}
+
+#game-over-screen {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 304px;
+    height: 604px;
+    background-color: rgba(0, 0, 0, 0.75);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 10;
+}
+
+#game-over-screen h2 {
+    color: #FF0D72;
+    margin-bottom: 20px;
+    text-align: center;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+#restart-btn {
+    background-color: #0DFF72;
+    color: #000000;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#restart-btn:hover {
+    background-color: #0bc255;
+}
+
+#side-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+#next-piece-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#tetris-canvas {
+    background-color: #000000;
+    border: 2px solid #555555;
+}
+
+#next-canvas {
+    background-color: #000000;
+    border: 2px solid #555555;
+    margin-top: 10px;
+}
+
+#share-btn {
+    background-color: #1DA1F2;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+}
+
+#share-btn:hover {
+    background-color: #0d8bd9;
+}
+
+@media (max-height: 750px) {
+    #game-container {
+        transform: scale(0.8);
+    }
+}
+
+@media (max-height: 600px) {
+    #game-container {
+        transform: scale(0.65);
+    }
+}

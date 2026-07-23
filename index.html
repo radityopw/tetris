@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Klasik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="score-board">
+            <div>Skor: <span id="score">0</span></div>
+            <div id="high-score-board">Skor Tertinggi: <span id="high-score">0</span></div>
+        </div>
+        <div id="canvas-container">
+            <canvas id="tetris-canvas" width="300" height="600"></canvas>
+            <div id="game-over-screen">
+                <h2>Permainan Berakhir</h2>
+                <button id="restart-btn">Main Lagi</button>
+            </div>
+            <div id="side-panel">
+                <div id="next-piece-container">
+                    <div>Selanjutnya</div>
+                    <canvas id="next-canvas" width="120" height="120"></canvas>
+                </div>
+                <button id="share-btn">Bagikan Skor</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
