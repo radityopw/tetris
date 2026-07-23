@@ -3,8 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    
     <title>Tetris Klasik</title>
-    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        const cssNode = document.createElement('link');
+        cssNode.rel = 'stylesheet';
+        cssNode.href = 'style.css?v=' + new Date().getTime();
+        document.head.appendChild(cssNode);
+    </script>
 </head>
 <body>
     <div id="game-container">
@@ -66,6 +77,10 @@
         </div>
     </div>
     
-    <script src="script.js"></script>
+    <script>
+        const jsNode = document.createElement('script');
+        jsNode.src = 'script.js?v=' + new Date().getTime();
+        document.body.appendChild(jsNode);
+    </script>
 </body>
 </html>
