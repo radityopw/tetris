@@ -2,31 +2,70 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>Tetris Klasik</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div id="game-container">
+        <h1 id="game-title">Tetris Klasik</h1>
+        
         <div id="score-board">
             <div>Skor: <span id="score">0</span></div>
-            <div id="high-score-board">Skor Tertinggi: <span id="high-score">0</span></div>
+            <div id="high-score-board">Tertinggi: <span id="high-score">0</span></div>
         </div>
+        
         <div id="canvas-container">
             <canvas id="tetris-canvas" width="300" height="600"></canvas>
+            
             <div id="game-over-screen">
                 <h2>Permainan Berakhir</h2>
                 <button id="restart-btn">Main Lagi</button>
             </div>
+
+            <div id="help-screen">
+                <h2>Panduan Bermain</h2>
+                <ul>
+                    <li><strong>Putar:</strong> Mengubah arah balok</li>
+                    <li><strong>Kiri/Kanan:</strong> Menggeser posisi</li>
+                    <li><strong>Bawah:</strong> Mempercepat laju turun</li>
+                </ul>
+                <p>Hancurkan baris penuh untuk mencetak skor.</p>
+                <button id="close-help-btn">Tutup</button>
+            </div>
+
+            <div id="share-screen">
+                <h2>Bagikan Skor</h2>
+                <button id="share-wa" class="share-btn-specific">WhatsApp</button>
+                <button id="share-fb" class="share-btn-specific">Facebook</button>
+                <button id="share-x" class="share-btn-specific">X (Twitter)</button>
+                <button id="share-tg" class="share-btn-specific">Telegram</button>
+                <button id="share-native" class="share-btn-specific">Lainnya...</button>
+                <button id="close-share-btn">Tutup</button>
+            </div>
+            
             <div id="side-panel">
                 <div id="next-piece-container">
                     <div>Selanjutnya</div>
                     <canvas id="next-canvas" width="120" height="120"></canvas>
                 </div>
+                <button id="help-btn">Bantuan</button>
                 <button id="share-btn">Bagikan Skor</button>
+                
+                <div id="mobile-controls">
+                    <button id="btn-rotate">Putar</button>
+                    <button id="btn-left">Kiri</button>
+                    <button id="btn-right">Kanan</button>
+                    <button id="btn-down">Bawah</button>
+                </div>
             </div>
         </div>
+
+        <div id="footer">
+            &copy; 2026 Hak Cipta <a href="https://about.me/radityopw" target="_blank">Radityo P.W.</a>
+        </div>
     </div>
+    
     <script src="script.js"></script>
 </body>
 </html>
